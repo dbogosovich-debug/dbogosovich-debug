@@ -26,5 +26,4 @@ Soy un profesional de logística y operaciones de Córdoba, Argentina, enfocado 
 
 ### 💬 Conectemos
 - 🌎 Ubicación: Córdoba, Argentina.
-- 💡 Abierto a intercambiar ideas sobre logística, supply chain, datos y organización de procesos.<!--
-**dbogosovich-debug/dbogosovich-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 💡 Abierto a intercambiar ideas sobre logística, supply chain, datos y organización de procesos.
