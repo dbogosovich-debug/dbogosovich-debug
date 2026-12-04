@@ -1,5 +1,3 @@
-## Hi there 👋
-
 ## Hola, soy Dodi 👋
 
 Soy un profesional de logística y operaciones de Córdoba, Argentina, enfocado en la mejora de procesos, el control de inventarios y el análisis de datos aplicado a la cadena de suministro.
